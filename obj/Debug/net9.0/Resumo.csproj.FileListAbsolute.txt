@@ -1,0 +1,14 @@
+C:\Users\427869\Downloads\Resumo\resumo\bin\Debug\net9.0\Resumo.exe
+C:\Users\427869\Downloads\Resumo\resumo\bin\Debug\net9.0\Resumo.deps.json
+C:\Users\427869\Downloads\Resumo\resumo\bin\Debug\net9.0\Resumo.runtimeconfig.json
+C:\Users\427869\Downloads\Resumo\resumo\bin\Debug\net9.0\Resumo.dll
+C:\Users\427869\Downloads\Resumo\resumo\bin\Debug\net9.0\Resumo.pdb
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.AssemblyInfoInputs.cache
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.AssemblyInfo.cs
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.csproj.CoreCompileInputs.cache
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.dll
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\refint\Resumo.dll
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.pdb
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\Resumo.genruntimeconfig.cache
+C:\Users\427869\Downloads\Resumo\resumo\obj\Debug\net9.0\ref\Resumo.dll
